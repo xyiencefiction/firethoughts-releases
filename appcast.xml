@@ -3,6 +3,18 @@
     <channel>
         <title>Firethoughts</title>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Sun, 29 Nov 2026 18:56:48 +0700</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The panel is ready to type the moment you summon it. No click needed first.
+- Export one Frame or several as a PDF or as pictures, resize several things at once, and drag out a text box at the width you want.
+- Subscript and superscript, stickers that keep their light when turned, and a calmer chat: the Sparks an AI is working on twinkle.
+]]></description>
+            <enclosure url="https://github.com/xyiencefiction/firethoughts-releases/releases/download/v0.9.1/Firethoughts-0.9.1.dmg" length="13201371" type="application/octet-stream" sparkle:edSignature="bU0UUiAQS5jQGWAmbXHB4/DGWJFrr8zDILgeYvJQDNbJqlsArbVBwRzo59ZCrd2cFX42Hm0yhQi5vH6Snp/xCA=="/>
+        </item>
+        <item>
             <title>0.9</title>
             <pubDate>Wed, 25 Nov 2026 13:53:12 +0700</pubDate>
             <sparkle:version>7</sparkle:version>
