@@ -59,6 +59,15 @@ the "Not Opened" message again, and your notes stay where they are.
   Mac's Keychain.
 - Other AI apps on your Mac see your notes only while you allow it in
   **Settings › AI**.
+- Calendar and Reminders are read only while you turn them on in Settings,
+  and never sent anywhere. Your calendar is never changed.
+- Reminders are changed only if you turn on "Make and tick reminders":
+  Firethoughts then makes the reminders you ask for or type as a task with a
+  date, and ticks the ones tied to a task. It never deletes one.
+- A place you type for a reminder is looked up with Apple Maps: only the
+  place's own words go to Apple.
+- An event or reminder you link is words in your Spark: an AI you share that
+  Spark with reads its title and time.
 
 ## Found a problem?
 
