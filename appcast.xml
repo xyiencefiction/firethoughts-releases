@@ -3,6 +3,26 @@
     <channel>
         <title>Firethoughts</title>
         <item>
+            <title>0.10</title>
+            <pubDate>Sun, 27 Dec 2026 00:52:54 +0700</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Widgets for your canvas: a month calendar, a tear-off day calendar, a task counter and a color swatch. The calendars and the counter come in several themes.
+- Folders for photos, documents and links. Open one to sort it, see a photo large, or write pages inside it.
+- Type “@” to link events, reminders, Apple Notes, Figma files and Notion pages.
+- A task you type with a date can become a reminder. Check it off in one place, and it’s checked in the other.
+- Washi tape, your own stickers, and highlight colors.
+- Tables: move between cells with the arrow keys, size each column and row, and paste a table from another app.
+- The chat reads the files you give it, and works inside a page or a folder.
+- A small map shows where you are on a big canvas.
+- Faster and safer: big drawings save without a pause, and one damaged item no longer stops a whole Spark from opening.
+- A privacy page says what the app reads and sends. It’s linked in Settings › Control.
+]]></description>
+            <enclosure url="https://github.com/xyiencefiction/firethoughts-releases/releases/download/v0.10/Firethoughts-0.10.dmg" length="13000783" type="application/octet-stream" sparkle:edSignature="7LHKm9xuOViyqNldtE5oTsShCiyAhdl+qUEbxQxtX95KTPnRn6psSmGuGJv8BH3HIaf1P4I7Jgn1GJ8skKdECg=="/>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Sun, 29 Nov 2026 18:56:48 +0700</pubDate>
             <sparkle:version>8</sparkle:version>
