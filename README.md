@@ -48,28 +48,11 @@ the "Not Opened" message again, and your notes stay where they are.
 
 ## Privacy
 
-- Your notes stay on your Mac, as plain files in Firethoughts' own folder,
-  unless you use AI with them. No account, no cloud, no analytics.
-- Link cards ask the linked website for its title and picture.
-- Once a day, Firethoughts asks this page on GitHub whether there is a new
-  version. You choose when to install it.
-- Chat sends your messages and the Sparks you enable to the AI you chose. Its
-  own privacy rules apply.
-- Firethoughts forgets your chats when you quit. API keys are kept in your
-  Mac's Keychain.
-- Other AI apps on your Mac see your notes only while you allow it in
-  **Settings › AI**.
-- Calendar and Reminders are read only while you turn them on in Settings,
-  and never sent anywhere. Your calendar is never changed.
-- Reminders are changed only if you turn on "Make and tick reminders":
-  Firethoughts then makes the reminders you ask for or type as a task with a
-  date, and ticks the ones tied to a task. It never deletes one.
-- A place you type for a reminder is looked up with Apple Maps: only the
-  place's own words go to Apple.
-- An event or reminder you link is words in your Spark: an AI you share that
-  Spark with reads its title and time.
+Your notes stay on your Mac as plain files, unless you share them with an AI. No
+account, no analytics. The [privacy page](PRIVACY.md) says what Firethoughts
+reads, what it sends, and to whom.
 
 ## Found a problem?
 
 Right-click the spark icon and choose **About Firethoughts**. Send me the
-version and build shown there, and what happened.
+version shown there, and what happened.
